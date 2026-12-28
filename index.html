@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f2e6">
+  <meta http-equiv="cache-control" content="no-cache">
+  <meta name="description" content="Expedição Bem-Estar — Livro 8 ANO. Uma viagem pelos 23 capítulos de Qualidade do Sono, com leitura ampliada, 69 desafios, BNCC em foco, curadoria e guia do professor.">
+  <title>Livro 8 ANO — Expedição Bem-Estar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23f3ca62'/%3E%3Cpath d='M43 20 35 37 21 44l8-17z' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fffdf7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/aula.css?v=1.0.0">
+</head>
+<body data-view="student">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  </svg>
+
+  <header class="app-header print-hide">
+    <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5 md:px-7">
+      <button type="button" id="brandHome" class="brand flex min-w-0 items-center gap-3 rounded-xl text-left" aria-label="Expedição Bem-Estar — ir para a Home">
+        <span class="brand-mark" aria-hidden="true">8</span>
+        <span class="min-w-0">
+          <span class="brand-kicker block truncate">Expedição Bem-Estar</span>
+          <span class="brand-sub block truncate">Livro 8 ANO</span>
+          <span class="brand-mobile">Livro 8</span>
+        </span>
+      </button>
+      <div class="flex flex-wrap items-center justify-end gap-2">
+        <button type="button" id="headerMapBtn" class="header-map-btn" aria-label="Home — ir para o mapa do livro" title="Home — ir para o mapa do livro">
+          <span class="header-map-icon" aria-hidden="true">←</span>
+          <span class="header-map-text" aria-hidden="true">Home</span>
+        </button>
+        <div id="progressChip" class="progress-chip" aria-live="polite" aria-label="0 de 23 capítulos concluídos">
+          <span id="progressText">0 de 23</span>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="Escolher visão do livro">
+          <button class="tab-btn" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="view-student" tabindex="0">Aluno(a)</button>
+          <button class="tab-btn" id="tab-teacher" type="button" role="tab" aria-selected="false" aria-controls="view-teacher" tabindex="-1">Professor(a)</button>
+        </div>
+        <button class="tab-btn mobile-view-toggle" id="mobileViewToggle" type="button" aria-label="Abrir área do professor">Professor(a)</button>
+        <button class="icon-round-btn reset-print-hide" id="resetBtn" type="button" title="Recomeçar expedição" aria-label="Recomeçar expedição">
+          <span aria-hidden="true" style="font-size:1.15rem;line-height:1">↺</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="mx-4 mt-4 rounded-2xl border-2 border-coral-deep bg-coral-soft p-4 font-bold">Ative o JavaScript para usar o mapa interativo. O guia do professor e o crédito do livro estão disponíveis nesta página.</div>
+  </noscript>
+  <div id="storageNotice" class="mx-auto mt-4 max-w-[1280px] px-4 md:px-7 print-hide" hidden>
+    <p class="rounded-2xl border-2 border-coral-deep bg-coral-soft p-3 text-sm font-bold">Neste navegador, o progresso não poderá ser salvo ao fechar a página. Você ainda pode fazer a aula normalmente.</p>
+  </div>
+
+  <main id="conteudo" tabindex="-1">
+    <div id="view-student" role="tabpanel" aria-labelledby="tab-student">
+      <div class="page-shell">
+        <section id="mapView" aria-labelledby="mapTitle">
+          <section class="book-hero">
+            <div class="book-hero-copy">
+              <p class="eyebrow">Livro 8 ANO <span aria-hidden="true">•</span> Projeto Escola Saudável</p>
+              <h1 id="mapTitle" tabindex="-1">Uma expedição por <span class="book-mark">todo o livro</span></h1>
+              <p class="book-hero-lead">23 capítulos, quatro estações, leitura ampliada e 69 desafios. Uma expedição para entender o sono, o corpo, a rotina e o cuidado no cotidiano.</p>
+              <div class="book-hero-actions">
+                <button class="btn btn-primary" id="startBtn" type="button">Começar pelo capítulo 1</button>
+                <button class="btn btn-secondary" id="passportBtn" type="button">Meu passaporte</button>
+              </div>
+              <ul class="hero-facts" aria-label="Resumo da expedição">
+                <li><strong>23</strong> capítulos</li>
+                <li><strong>4</strong> estações</li>
+                <li><strong>69</strong> desafios</li>
+              </ul>
+            </div>
+            <figure class="book-cover">
+              <img src="assets/img/capa-livro-8-ano.webp" width="851" height="1107" alt="Capa do LIVRO 8 ANO — Qualidade do Sono, do Projeto Escola Saudável." decoding="async">
+              <figcaption>Livro 8 ANO — Qualidade do Sono</figcaption>
+            </figure>
+          </section>
+
+          <section class="how-it-works" aria-labelledby="howItWorks">
+            <h2 id="howItWorks">Como funciona</h2>
+            <div class="how-grid">
+              <article class="how-card"><span class="how-num" aria-hidden="true">1</span><h3>Leia e investigue</h3><p>Cada capítulo traz objetivos, leitura ampliada, glossário e um quadro BNCC em foco.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">2</span><h3>Enfrente 3 desafios</h3><p>Responda com calma. O feedback explica cada resposta e você pode tentar outra vez.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">3</span><h3>Planeje um cuidado</h3><p>Marque até 2 possibilidades. O progresso fica salvo neste dispositivo, sem notas.</p></article>
+            </div>
+          </section>
+
+          <section class="bncc-overview" aria-labelledby="bnccOverviewTitle">
+            <div class="bncc-overview-copy">
+              <p class="eyebrow">BNCC em foco</p>
+              <h2 id="bnccOverviewTitle">O currículo também fala com você</h2>
+              <p><strong>BNCC</strong> é a Base Nacional Comum Curricular, referência para o que se aprende na escola. Esta expedição mobiliza competências gerais e dialoga com Ciências da Natureza, Educação Física e Língua Portuguesa. Cada missão mostra, em <strong>“BNCC em foco”</strong>, os códigos e o que eles significam.</p>
+              <p class="bncc-overview-note">A proposta retoma e amplia algumas aprendizagens, sem transformar a BNCC em uma lista decorada.</p>
+            </div>
+            <ul class="bncc-overview-list" aria-label="Exemplos de códigos BNCC mobilizados na expedição">
+              <li><strong>Competências gerais</strong> 2, 8 e 10</li>
+              <li><strong>Diálogo curricular</strong> Ciências da Natureza, Educação Física e Língua Portuguesa</li>
+              <li><strong>Tema integrador</strong> saúde, cidadania e cuidado com o próprio corpo e com os outros</li>
+            </ul>
+          </section>
+
+          <section class="book-map" aria-labelledby="bookMapTitle">
+            <div class="map-section-head">
+              <div>
+                <p class="eyebrow">O mapa</p>
+                <h2 id="bookMapTitle">23 capítulos, 4 estações</h2>
+              </div>
+              <p class="map-section-note">Você pode seguir na ordem ou escolher qualquer capítulo. As estações agrupam temas; não são uma fila obrigatória.</p>
+            </div>
+            <div id="stations"></div>
+          </section>
+
+          <footer class="map-footer">
+            <p>Material adaptado do livro <em>Tecnologia humana e projeto de vida: 8º ano — qualidade do sono</em>, de Thanguy Friço e Fabrício Corrêa (Editora Saúde Brasil, 2021).</p>
+          </footer>
+        </section>
+
+        <section id="missionView" hidden aria-labelledby="missionTitle">
+          <div class="mission-topbar">
+            <button type="button" id="backToMap" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Home</button>
+            <span class="mission-progress" id="missionProgress"></span>
+          </div>
+
+          <article class="mission-paper">
+            <p class="eyebrow" id="missionStation"></p>
+            <h1 id="missionTitle" tabindex="-1"></h1>
+            <p class="mission-meta" id="missionMeta"></p>
+
+            <section class="mission-block objectives-block" aria-labelledby="objectivesHeading">
+              <p class="eyebrow">Sua bússola</p>
+              <h2 id="objectivesHeading">Nesta missão, você vai…</h2>
+              <ul id="missionObjectives" class="objectives-list"></ul>
+            </section>
+
+            <section class="mission-block reading-block" aria-labelledby="readingHeading">
+              <p class="eyebrow">Leitura ampliada <span aria-hidden="true">•</span> p. <span id="missionReadingPages"></span></p>
+              <h2 id="readingHeading">Investigue com calma</h2>
+              <div id="missionReading" class="reading-sections"></div>
+              <details id="missionGlossaryDetails" class="glossary-details">
+                <summary>Palavras-chave da missão</summary>
+                <dl id="missionGlossary" class="glossary-list"></dl>
+              </details>
+            </section>
+
+            <section class="mission-block bncc-block" aria-labelledby="bnccHeading">
+              <p class="eyebrow">BNCC <span aria-hidden="true">•</span> Base Nacional Comum Curricular</p>
+              <h2 id="bnccHeading">O que você mobiliza aqui</h2>
+              <p class="bncc-intro">Estas são aprendizagens da BNCC que esta missão ajuda a praticar. A proposta retoma e amplia conhecimentos, sem transformar a aprendizagem em uma lista de conteúdos decorados.</p>
+              <ul id="missionBncc" class="bncc-list"></ul>
+            </section>
+
+            <section class="mission-block quiz-block" aria-labelledby="quizHeading">
+              <p class="eyebrow">Mostre o que entendeu <span aria-hidden="true">•</span> 3 desafios</p>
+              <h2 id="quizHeading">Desafio</h2>
+              <p class="quiz-instruction">Responda a uma pergunta por vez. Se errar, releia a leitura ampliada e tente novamente: o objetivo não é acertar de primeira.</p>
+              <div id="missionQuiz" class="quiz-list"></div>
+              <p id="missionFeedback" class="quiz-feedback" role="status" aria-live="polite" tabindex="-1"></p>
+            </section>
+
+            <section id="missionTakeaway" class="mission-block mission-takeaway" aria-labelledby="takeawayHeading" hidden>
+              <h2 id="takeawayHeading">Para guardar</h2>
+              <p id="missionTakeawayText"></p>
+            </section>
+
+            <section id="missionPlan" class="mission-block mission-plan" aria-labelledby="planHeading">
+              <p class="eyebrow">Da ideia para a vida</p>
+              <h2 id="planHeading">Meu plano de cuidado</h2>
+              <p class="plan-intro">Escolha até <strong>2</strong> cuidados possíveis para esta semana. Não é um treino obrigatório, não vale nota e você pode trocar depois. Se nada fizer sentido para a sua vida, deixe em branco.</p>
+              <div id="missionPlanOptions" class="plan-options"></div>
+              <p id="missionPlanSummary" class="plan-summary" role="status" aria-live="polite"></p>
+            </section>
+
+            <nav class="mission-nav" aria-label="Navegar entre capítulos">
+              <button type="button" id="prevMission" class="btn btn-secondary btn-small"><span aria-hidden="true">←</span> Capítulo anterior</button>
+              <button type="button" id="nextMission" class="btn btn-primary btn-small">Próximo capítulo <span aria-hidden="true">→</span></button>
+            </nav>
+          </article>
+        </section>
+
+        <section id="passportView" hidden aria-labelledby="passportTitle">
+          <div class="mission-topbar">
+            <button type="button" id="passportBack" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Home</button>
+          </div>
+          <article class="passport-card">
+            <p class="eyebrow">Passaporte da expedição</p>
+            <h1 id="passportTitle" tabindex="-1">Sua viagem pelo livro</h1>
+            <p id="passportCount" class="passport-count"></p>
+            <div class="passport-ruler" aria-hidden="true"><span id="passportFill"></span></div>
+            <div id="passportList"></div>
+            <div class="passport-actions">
+              <button type="button" id="printPassportBtn" class="btn btn-secondary btn-small">Imprimir / salvar PDF</button>
+            </div>
+          </article>
+        </section>
+      </div>
+    </div>
+
+    <div id="view-teacher" role="tabpanel" aria-labelledby="tab-teacher" hidden>
+      <div class="page-shell">
+        <header class="teacher-hero">
+          <p class="eyebrow">Guia do professor(a) <span aria-hidden="true">•</span> livro inteiro</p>
+          <h1 id="teacherTitle" tabindex="-1">Uma expedição pelo <span class="book-mark">Livro 8 ANO</span></h1>
+          <p class="teacher-lead">23 capítulos, 4 estações e uma sequência de missões sobre qualidade do sono. Cada missão trabalha objetivos, leitura ampliada com glossário, três desafios, BNCC em foco e um plano de cuidado possível.</p>
+          <div class="teacher-tags">
+            <span class="tag">23 capítulos</span><span class="tag sun">4 estações</span><span class="tag coral">1 passaporte</span><span class="tag sky">Sem ranking</span>
+          </div>
+        </header>
+
+        <section class="teacher-section" aria-labelledby="docenciaTitle">
+          <p class="eyebrow">01 <span aria-hidden="true">•</span> Antes de começar</p>
+          <h2 id="docenciaTitle" class="teacher-heading">Como usar esta aula</h2>
+          <div class="teacher-two-col">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">O que o estudante faz</h3>
+              <ul class="teacher-list">
+                <li>Escolhe capítulos pelo <strong>mapa</strong> ou segue a ordem sugerida.</li>
+                <li>Lê a <strong>leitura ampliada</strong>, consulta o glossário e o quadro <strong>BNCC em foco</strong>.</li>
+                <li>Responde a <strong>três desafios</strong> por capítulo, com feedback e nova tentativa.</li>
+                <li>Registra a <strong>frase para guardar</strong>, escolhe até dois cuidados possíveis e acompanha o próprio progresso.</li>
+                <li>Ao final, consulta o <strong>passaporte</strong>: os capítulos visitados e suas ideias.</li>
+              </ul>
+            </article>
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Como o mapa funciona</h3>
+              <p>O livro foi organizado em quatro estações temáticas. O estudante não precisa percorrer todos os capítulos em um único dia e pode pular diretamente para um assunto. O progresso fica salvo apenas no <code>localStorage</code> do navegador usado: não é nota, ranking ou diagnóstico.</p>
+              <p class="mt-2"><strong>23 missões com leitura e prática podem virar:</strong> uma ou duas aulas por capítulo, tarefa de casa, centro de rotação ou percurso individual. Cada missão leva cerca de 15 a 25 minutos. A sugestão abaixo é um ponto de partida, não uma prescrição.</p>
+            </article>
+          </div>
+          <div class="callout sky mt-4"><strong>Não é uma prova.</strong> As missões são formativas: o erro é uma pista. Evite atribuir pontos ou comparar o número de capítulos concluídos entre estudantes. O passaporte é um registro pessoal de percurso.</div>
+          <details class="teacher-details mt-4">
+            <summary>Plano sugerido em 8 encontros (ou mais, conforme o ritmo da turma)</summary>
+            <ol class="lesson-plan">
+              <li><strong>Encontro 1 — Sono e saúde:</strong> capítulos 1–4. Acolher o grupo e diferenciar necessidade de sono de “luta contra o sono”. Pergunta: “O que você costuma ouvir sobre dormir?”</li>
+              <li><strong>Encontro 2 — O sono em cada fase:</strong> capítulos 5–7. Necessidade de sono, infância e mudanças na adultez e na velhice.</li>
+              <li><strong>Encontro 3 — Ritmos e fases:</strong> capítulos 8–10. Adolescência, cronotipos e fases do sono.</li>
+              <li><strong>Encontro 4 — Higiene e hábitos:</strong> capítulos 11–13. Fatores, higiene do sono e formas seguras de induzir o sono.</li>
+              <li><strong>Encontro 5 — Inimigos e privação:</strong> capítulos 14–16. Hábitos, cafeína e privação do sono.</li>
+              <li><strong>Encontro 6 — Sono e emoções:</strong> capítulos 17–19. Ansiedade, distúrbios do sono e saúde mental, sem diagnosticar.</li>
+              <li><strong>Encontro 7 — Sono, corpo e trânsito:</strong> capítulos 20–22. Obesidade, acidentes e posição ao dormir, com cuidado e sem estigma.</li>
+              <li><strong>Encontro 8 — Cuidado e escolhas:</strong> capítulo 23 e síntese. Colchão, remédios, interações e projeto de cuidado. Fechar com o passaporte.</li>
+            </ol>
+          </details>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="curadoriaTitle">
+          <p class="eyebrow">02 <span aria-hidden="true">•</span> Curadoria</p>
+          <h2 id="curadoriaTitle" class="teacher-heading">Cuidados com o conteúdo</h2>
+          <div class="callout">
+            <strong>O livro é o ponto de partida; não é um roteiro pronto.</strong> A aula aproxima os capítulos em 23 ideias-chave e faz ajustes de linguagem. Alguns trechos do original podem reforçar comparações de desempenho, “força de vontade”, estética corporal ou promessas de suplementos. Eles podem ser lidos criticamente com a turma, não repetidos como regras.
+          </div>
+          <div class="teacher-two-col mt-4">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Sono, corpo e desempenho</h3>
+              <ul class="teacher-list">
+                <li><strong>Não peça que estudantes contem suas horas de sono, relatem roncos ou sonolência, mostrem medicações ou exponham medo de dormir.</strong> O sono é um assunto pessoal e não deve virar diagnóstico ou exposição.</li>
+                <li><strong>Sono não é sinal de força de vontade, preguiça ou caráter.</strong> A necessidade e o ritmo variam entre as pessoas e mudam ao longo da vida.</li>
+                <li><strong>Evite discursos de culpa, “dormir menos é mais produtivo” e comparações de rotina.</strong> Escola, trabalho, família, segurança, renda, saúde e emoções influenciam a qualidade do sono.</li>
+                <li><strong>Não prescreva melatonina, remédios, suplementos, doses de cafeína ou horários rígidos.</strong> Dúvidas individuais devem ser encaminhadas a profissionais de saúde.</li>
+              </ul>
+            </article>
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Temas sensíveis</h3>
+              <ul class="teacher-list">
+                <li><strong>Ansiedade, depressão e saúde mental:</strong> não diagnostique nem rotule. Acolha o relato, preserve a privacidade e encaminhe à equipe pedagógica e ao serviço de saúde de referência.</li>
+                <li><strong>Distúrbios do sono:</strong> insônia, apneia, narcolepsia e outros não são motivo de piada. Ensine a reconhecer sinais e a buscar avaliação, sem tratar colegas como casos.</li>
+                <li><strong>Obesidade e imagem corporal:</strong> a relação com o sono é complexa e multifatorial. Evite comentar corpos ou responsabilizar a pessoa pelo seu peso.</li>
+                <li><strong>Cafeína, medicamentos e suplementos:</strong> não incentive uso, não compartilhe receitas e reforce a importância da orientação profissional.</li>
+                <li><strong>Álcool, tabaco e trânsito:</strong> aborde prevenção e segurança, sem estigmatizar nem estimular o uso. Se alguém compartilhar experiência pessoal, acolha e preserve a privacidade.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callout green mt-4"><strong>Se um estudante compartilhar sofrimento</strong> relacionado ao sono, ao corpo ou à saúde mental, acolha sem julgar, evite pedir detalhes e encaminhe à equipe pedagógica e ao serviço de saúde de referência. Não transforme a sala em espaço de diagnóstico.</div>
+          <p class="teacher-note mt-3"><strong>Podcasts:</strong> a primeira versão ainda não inclui episódios de áudio. Os áudios do Livro 8 serão incorporados quando forem fornecidos, com player, transcrição e nota de curadoria, como no volume anterior.</p>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="accessTitle">
+          <p class="eyebrow">03 <span aria-hidden="true">•</span> Para todas as pessoas</p>
+          <h2 id="accessTitle" class="teacher-heading">Acessibilidade e inclusão</h2>
+          <div class="teacher-two-col">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Já está incluído</h3>
+              <ul class="teacher-list">
+                <li>Navegação por teclado, foco visível, link de salto e headings em ordem.</li>
+                <li>Botões com nomes acessíveis; informação nunca depende apenas de cor.</li>
+                <li>Feedback escrito e anunciado por região <code>aria-live</code>.</li>
+                <li>Respeito à preferência do sistema por reduzir movimento.</li>
+                <li>Mapa, missões, passaporte e guia funcionam sem internet depois de baixados.</li>
+              </ul>
+            </article>
+            <article class="teacher-card bg-sky-soft">
+              <h3 class="teacher-card-title">Adaptações didáticas</h3>
+              <ul class="teacher-list">
+                <li><strong>Leitura em duplas:</strong> uma pessoa lê um trecho da leitura ampliada, a outra explica antes de responder.</li>
+                <li><strong>Sem leitura autônoma:</strong> leia em voz alta; as ideias-chave são curtas.</li>
+                <li><strong>Baixa visão:</strong> aumente o zoom do navegador (Ctrl/Cmd +) e projete a tela.</li>
+                <li><strong>Altas habilidades:</strong> peça uma fonte confiável, uma contraposição ou uma pergunta que ficou em aberto.</li>
+                <li><strong>Mobilidade:</strong> todas as missões são de escolha por botão, sem arrastar nem cronômetro.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="keyTitle">
+          <p class="eyebrow">04 <span aria-hidden="true">•</span> Desafios</p>
+          <h2 id="keyTitle" class="teacher-heading">Gabarito comentado</h2>
+          <p class="teacher-note">Cada capítulo tem <strong>três desafios</strong> de três alternativas, um deles de aplicação. O gabarito traz a pergunta, a alternativa correta e o feedback. Use para orientar a conversa; mais importante que acertar é explicar o raciocínio.</p>
+          <div id="answerKey" class="answer-key"></div>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="sourcesTitle">
+          <p class="eyebrow">05 <span aria-hidden="true">•</span> Rastreabilidade</p>
+          <h2 id="sourcesTitle" class="teacher-heading">Fontes e créditos</h2>
+          <div class="teacher-card">
+            <ul class="teacher-list">
+              <li><strong>Livro-base:</strong> FRIÇO, Thanguy; CORRÊA, Fabrício. <em>Tecnologia humana e projeto de vida: 8º ano — qualidade do sono</em>. Vila Velha: Editora Saúde Brasil, 2021. 85 páginas digitais no PDF fornecido (pp. 3–95).</li>
+              <li><strong>Currículo:</strong> BRASIL. Ministério da Educação. <em>Base Nacional Comum Curricular</em>. Brasília: MEC, 2018. A proposta dialoga com as competências gerais 2, 8 e 10 e com Ciências da Natureza, Educação Física e Língua Portuguesa. Cada missão mostra ao estudante o quadro “BNCC em foco”; o detalhamento pedagógico está neste guia.</li>
+              <li><strong>Curadoria de sono e saúde:</strong> AMERICAN ACADEMY OF SLEEP MEDICINE. Recomendações de duração do sono para crianças e adolescentes. Centers for Disease Control and Prevention. <em>Sleep and health</em>; National Heart, Lung, and Blood Institute. <em>Sleep, learning, memory, and mood</em>.</li>
+              <li><strong>Capa do livro:</strong> reproduzida do PDF fornecido para a aula, com recorte das marcas de impressão. Os direitos autorais são dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.</li>
+            </ul>
+            <p class="mt-2 text-sm"><strong>Observação:</strong> esta é uma adaptação didática. O livro não é redistribuído no repositório, e o PDF original não foi modificado. Consulte <code>CREDITOS.md</code> e <code>LEIA-ME.md</code> no pacote para os detalhes.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="resetDialog" class="reset-dialog print-hide" aria-labelledby="resetTitle">
+    <div class="flex items-start gap-3">
+      <div class="seal-big shrink-0 !w-14 !h-14 !shadow-[3px_3px_0_var(--color-ink)]" aria-hidden="true"><svg class="w-7 h-7"><use href="#icon-reset"></use></svg></div>
+      <div>
+        <p class="eyebrow">Antes de recomeçar</p>
+        <h2 id="resetTitle" class="mt-1 text-3xl font-semibold leading-none">Apagar seu progresso?</h2>
+        <p class="mt-2 text-sm font-semibold leading-snug text-ink-2">Isso apaga os desafios respondidos e os capítulos concluídos neste dispositivo. Não dá para desfazer.</p>
+      </div>
+    </div>
+    <div class="mt-5 flex flex-wrap justify-end gap-2">
+      <button class="btn btn-secondary btn-small" id="cancelReset" type="button">Continuar de onde parei</button>
+      <button class="btn btn-primary btn-small" id="confirmReset" type="button">Sim, recomeçar</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="srStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/app.js?v=1.0.0"></script>
+</body>
+</html>
