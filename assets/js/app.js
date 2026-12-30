@@ -2362,6 +2362,7 @@
 
 
 
+    $$('.podcast-box').forEach((box) => { box.hidden = Number(box.dataset.podcastFor) !== m.id; });
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 8 ANO — Aula integrada com todos os capítulos**.
-Versão 1.0.0, 28 de dezembro de 2026.
+Versão 1.1.0, 30 de dezembro de 2026.
 
 ### Livro-base
 
@@ -36,11 +36,39 @@ As 23 aulas individuais estão em `../aulas_pdf/`, nomeadas por estação e posi
 
 ### Podcasts e transcrições
 
-Esta versão 1.0.0 ainda não contém podcasts. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios. Quando os arquivos de áudio forem fornecidos pelo responsável, cada episódio será integrado à sua missão com player de áudio, transcrição e nota de curadoria.
+Os **23 episódios** foram fornecidos pelo responsável pela aula em 30 de dezembro de 2026, um para cada capítulo. Cada arquivo de origem segue o padrão `Livro 8 - Estação N - Aula M.m4a`. Os M4A estão em `assets/audio/` (AAC, estéreo, 44,1 kHz, ~128 kb/s, sem vídeo). Não há autoria individual declarada nos metadados nem licença aberta declarada.
+
+Cada episódio está integrado à sua missão com player de áudio nativo, capa quadrada própria, transcrição em 9 parágrafos e nota de curadoria. As capas em `assets/img/podcast/` são composições próprias da aula, inspiradas na identidade visual dos podcasts do Livro 6 ANO. As transcrições foram produzidas localmente com Whisper e revisadas para pontuação, nomes próprios e concordância, sem preenchimento especulativo.
+
+| Cap. | Título | Origem | Arquivo no site | Duração |
+|---:|---|---|---|---|
+| 1 | Você luta contra o sono? | Estação 1 — Sono e saúde · Aula 1 | `assets/audio/voce-luta-contra-o-sono.m4a` | 5 min 29 s |
+| 2 | A importância de dormir bem para a saúde | Estação 1 — Sono e saúde · Aula 2 | `assets/audio/a-importancia-de-dormir-bem-para-a-saude.m4a` | 5 min 43 s |
+| 3 | Como criar uma rotina de sono? | Estação 1 — Sono e saúde · Aula 3 | `assets/audio/como-criar-uma-rotina-de-sono.m4a` | 5 min 26 s |
+| 4 | Hormônios do sono | Estação 1 — Sono e saúde · Aula 4 | `assets/audio/hormonios-do-sono.m4a` | 5 min 19 s |
+| 5 | Existe uma necessidade de sono para cada pessoa? | Estação 2 — O sono em cada fase · Aula 1 | `assets/audio/existe-uma-necessidade-de-sono-para-cada-pessoa.m4a` | 5 min 38 s |
+| 6 | O sono na infância | Estação 2 — O sono em cada fase · Aula 2 | `assets/audio/o-sono-na-infancia.m4a` | 4 min 25 s |
+| 7 | Como é o sono nos adultos e nos idosos? | Estação 2 — O sono em cada fase · Aula 3 | `assets/audio/como-e-o-sono-nos-adultos-e-nos-idosos.m4a` | 5 min 15 s |
+| 8 | O sono na adolescência | Estação 2 — O sono em cada fase · Aula 4 | `assets/audio/o-sono-na-adolescencia.m4a` | 4 min 52 s |
+| 9 | Quais são os cronotipos do ritmo circadiano? | Estação 2 — O sono em cada fase · Aula 5 | `assets/audio/quais-sao-os-cronotipos-do-ritmo-circadiano.m4a` | 4 min 30 s |
+| 10 | Fases do sono | Estação 2 — O sono em cada fase · Aula 6 | `assets/audio/fases-do-sono.m4a` | 5 min 40 s |
+| 11 | Fatores que podem afetar sua qualidade do sono | Estação 3 — Higiene e hábitos do sono · Aula 1 | `assets/audio/fatores-que-podem-afetar-sua-qualidade-do-sono.m4a` | 5 min 17 s |
+| 12 | O que é higiene do sono? | Estação 3 — Higiene e hábitos do sono · Aula 2 | `assets/audio/o-que-e-higiene-do-sono.m4a` | 5 min 23 s |
+| 13 | Como induzir seu sono? | Estação 3 — Higiene e hábitos do sono · Aula 3 | `assets/audio/como-induzir-seu-sono.m4a` | 5 min 33 s |
+| 14 | Os inimigos do sono | Estação 3 — Higiene e hábitos do sono · Aula 4 | `assets/audio/os-inimigos-do-sono.m4a` | 5 min 34 s |
+| 15 | Cafeína: riscos e benefícios | Estação 3 — Higiene e hábitos do sono · Aula 5 | `assets/audio/cafeina-riscos-e-beneficios.m4a` | 5 min 47 s |
+| 16 | Privação do sono: desperte para esse problema | Estação 3 — Higiene e hábitos do sono · Aula 6 | `assets/audio/privacao-do-sono-desperte-para-esse-problema.m4a` | 5 min 31 s |
+| 17 | Qual impacto da ansiedade no sono? | Estação 4 — Sono, mente e segurança · Aula 1 | `assets/audio/qual-impacto-da-ansiedade-no-sono.m4a` | 5 min 24 s |
+| 18 | Distúrbios do sono | Estação 4 — Sono, mente e segurança · Aula 2 | `assets/audio/disturbios-do-sono.m4a` | 5 min 36 s |
+| 19 | Qual a relação do sono com os transtornos emocionais? | Estação 4 — Sono, mente e segurança · Aula 3 | `assets/audio/qual-a-relacao-do-sono-com-os-transtornos-emocionais.m4a` | 5 min 30 s |
+| 20 | Qual a relação do sono com a obesidade? | Estação 4 — Sono, mente e segurança · Aula 4 | `assets/audio/qual-a-relacao-do-sono-com-a-obesidade.m4a` | 5 min 12 s |
+| 21 | A relação do sono com os acidentes de trânsito | Estação 4 — Sono, mente e segurança · Aula 5 | `assets/audio/a-relacao-do-sono-com-os-acidentes-de-transito.m4a` | 4 min 38 s |
+| 22 | Qual a posição ideal para dormir? | Estação 4 — Sono, mente e segurança · Aula 6 | `assets/audio/qual-a-posicao-ideal-para-dormir.m4a` | 5 min 13 s |
+| 23 | A escolha do colchão | Estação 4 — Sono, mente e segurança · Aula 7 | `assets/audio/a-escolha-do-colchao.m4a` | 5 min 35 s |
 
 ### O que não foi usado
 
-O Livro 7 ANO serviu como modelo de arquitetura, experiência e processo editorial. Seus textos, missões, perguntas, glossários, imagens e podcasts não foram incorporados a esta aula. Também não há transcrições de áudio nesta versão.
+O Livro 7 ANO serviu como modelo de arquitetura, experiência e processo editorial. Seus textos, missões, perguntas, glossários, imagens, podcasts e transcrições não foram incorporados a esta aula. As transcrições da versão 1.1.0 são dos áudios fornecidos para o Livro 8 ANO.
 
 ### Marcas
 

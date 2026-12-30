@@ -20,13 +20,26 @@ const link = /<link rel="stylesheet" href="assets\/css\/aula\.css(?:\?[^\"]*)?">
 if (!link.test(html)) throw new Error('Folha de estilo não encontrada no HTML.');
 html = html.replace(link, `<style>\n${css}\n</style>`);
 
-// 2) Capa do livro. Não há imagens de podcast nesta versão.
+// 2) Capa do livro.
 const rel = 'img/capa-livro-8-ano.webp';
 const uri = dataUri(path.join(root, 'assets', rel), 'image/webp');
 if (!html.includes(`assets/${rel}`)) throw new Error('Capa não encontrada no HTML: ' + rel);
 html = html.split(`assets/${rel}`).join(uri);
 
-// 3) Aplicação JS.
+// 3) Podcasts: incorpora apenas os arquivos efetivamente referenciados no HTML.
+html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo de áudio \(M4A\)<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo de áudio.</span>');
+const audioFiles = [...new Set([...html.matchAll(/assets\/audio\/[^"']+\.m4a/g)].map((m) => m[0]))];
+for (const audioFile of audioFiles) {
+  html = html.split(audioFile).join(dataUri(path.join(root, audioFile), 'audio/mp4'));
+}
+const podcastImages = [...new Set([...html.matchAll(/assets\/img\/podcast\/[^"']+\.webp/g)].map((m) => m[0]))];
+for (const image of podcastImages) {
+  html = html.split(image).join(dataUri(path.join(root, image), 'image/webp'));
+}
+if (html.split('data:audio/mp4;base64,').length !== audioFiles.length + 1) throw new Error('Cada M4A deveria aparecer uma única vez.');
+if (html.includes('assets/audio/')) throw new Error('Sobrou referência a assets/audio/ no arquivo único.');
+
+// 4) Aplicação JS.
 let scripts = 0;
 html = html.replace(/<script src="([^"]+)"><\/script>/g, (_, src) => {
   const file = src.split('?')[0];
@@ -40,7 +53,7 @@ if (scripts !== 1) throw new Error('Esperado 1 script local; encontrados ' + scr
 const leftovers = [...html.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)].map((m) => m[1]);
 if (leftovers.length) throw new Error('Ainda há recursos externos à pasta: ' + [...new Set(leftovers)].join(', '));
 
-const banner = '<!doctype html>\n<!-- Versão mobile em ARQUIVO ÚNICO. CSS, JavaScript, fontes, capa e aplicação estão incorporados para abrir diretamente no celular, sem a pasta assets/. Sem podcasts nesta versão. -->';
+const banner = '<!doctype html>\n<!-- Versão mobile em ARQUIVO ÚNICO. CSS, JavaScript, fontes, capa, podcasts e aplicação estão incorporados para abrir diretamente no celular, sem a pasta assets/. -->';
 html = html.replace('<!doctype html>', banner);
 const out = path.resolve(root, '..', 'Aula_Livro_8_ANO_mobile.html');
 fs.writeFileSync(out, html);

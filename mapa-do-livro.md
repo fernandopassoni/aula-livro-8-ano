@@ -1,6 +1,6 @@
 # Mapa do livro — Livro 8 ANO
 
-**Versão 1.0.0 — aula integrada.** Cada um dos 23 capítulos do sumário tem objetivos, leitura ampliada, glossário, três desafios, plano de cuidado e BNCC em foco. O mapa reproduz o percurso do estudante para planejamento e impressão.
+**Versão 1.1.0 — aula integrada.** Cada um dos 23 capítulos do sumário tem objetivos, leitura ampliada, glossário, três desafios, plano de cuidado e BNCC em foco. O mapa reproduz o percurso do estudante para planejamento e impressão.
 
 As 23 aulas também estão disponíveis em PDF individual, um arquivo por capítulo, em `aulas/8ano/aulas_pdf/`.
 

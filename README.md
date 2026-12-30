@@ -1,6 +1,6 @@
 # Livro 8 ANO — Expedição Bem-Estar
 
-**Versão 1.0.0 — aula integrada de Qualidade do Sono, com 23 missões em 4 estações. Primeira versão sem podcasts.**
+**Versão 1.1.0 — aula integrada de Qualidade do Sono, com 23 missões em 4 estações e os 23 podcasts (um por capítulo).**
 
 ## Publicado
 
@@ -19,9 +19,9 @@ Aula-mãe mobile-first e offline com **23 capítulos do LIVRO 8 ANO — Qualidad
 - passaporte do livro, com opção de imprimir/salvar PDF;
 - guia do professor com plano de 8 encontros, curadoria de temas sensíveis, acessibilidade e gabarito comentado dos 69 desafios;
 - BNCC conferida no documento oficial do MEC (2018): competências gerais 2, 8 e 10, em diálogo com Ciências da Natureza, Educação Física e Língua Portuguesa;
-- 23 aulas em PDF, com capa, leitura, desafios, glossário, plano de cuidado, BNCC e gabarito — **arquivos-base para os futuros podcasts**. [Baixar o pacote de PDFs (23 aulas)](https://github.com/fernandopassoni/aula-livro-8-ano/releases/latest/download/Aulas_Livro_8_ANO_pdfs.zip).
+- 23 aulas em PDF, com capa, leitura, desafios, glossário, plano de cuidado, BNCC e gabarito — **roteiro-base dos 23 podcasts**. [Baixar o pacote de PDFs (23 aulas)](https://github.com/fernandopassoni/aula-livro-8-ano/releases/latest/download/Aulas_Livro_8_ANO_pdfs.zip).
 
-**Ainda não há podcasts nesta versão.** Os áudios serão inseridos posteriormente, com player, transcrição e nota de curadoria. As 23 aulas em PDF foram produzidas para servir de roteiro-base a esses episódios.
+**23 podcasts integrados:** um por capítulo, com player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. O arquivo único offline também inclui os áudios e as capas. As 23 aulas em PDF foram produzidas como roteiro-base desses episódios.
 
 A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.
 

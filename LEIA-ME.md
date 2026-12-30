@@ -23,7 +23,7 @@ O material foi criado a partir de `LIVRO 8 ANO.pdf`. O conteúdo é autoral, ins
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** 4 sugestões por capítulo; o estudante escolhe até 2, de forma opcional e mutável, sem caráter de prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 69 desafios e fontes.
-- **Sem podcasts nesta versão:** as 23 aulas em PDF de `aulas/8ano/aulas_pdf/` foram produzidas para servir de roteiro-base aos episódios. O pacote também está no [GitHub Releases do Livro 8 ANO](https://github.com/fernandopassoni/aula-livro-8-ano/releases/latest/download/Aulas_Livro_8_ANO_pdfs.zip). Quando os áudios forem fornecidos, serão incorporados com player, transcrição e nota de curadoria.
+- **23 podcasts:** um por capítulo, com player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. As 23 aulas em PDF de `aulas/8ano/aulas_pdf/` serviram de roteiro-base aos episódios. O pacote também está no [GitHub Releases do Livro 8 ANO](https://github.com/fernandopassoni/aula-livro-8-ano/releases/latest/download/Aulas_Livro_8_ANO_pdfs.zip).
 - **Capa do livro** e identidade visual desta coleção, com fontes locais. A capa foi renderizada do PDF fornecido e recortada.
 
 ## Curadoria
@@ -76,6 +76,6 @@ O progresso desta versão usa a chave `expedicao-bem-estar-livro8-v1`, separada 
 
 **Publicado em:** <https://fernandopassoni.github.io/aula-livro-8-ano/> — repositório <https://github.com/fernandopassoni/aula-livro-8-ano>.
 
-O site é um produto independente, em `aula-livro-8-ano`, e não altera os Livros 6 e 7 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 0,42 MiB.
+O site é um produto independente, em `aula-livro-8-ano`, e não altera os Livros 6 e 7 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 153,53 MiB, com a capa e os 23 podcasts embutidos.
 
-**Versão 1.0.0 — 28 de dezembro de 2026.** Primeira versão do Livro 8 ANO: 23 missões, 4 estações, 69 desafios e BNCC do 8º ano. Áudio dos podcasts pendente.
+**Versão 1.1.0 — 30 de dezembro de 2026.** Livro 8 ANO: 23 missões, 4 estações, 69 desafios, BNCC do 8º ano e os 23 podcasts integrados, um por capítulo. Série completa.
