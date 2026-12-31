@@ -26,6 +26,13 @@ const uri = dataUri(path.join(root, 'assets', rel), 'image/webp');
 if (!html.includes(`assets/${rel}`)) throw new Error('Capa não encontrada no HTML: ' + rel);
 html = html.split(`assets/${rel}`).join(uri);
 
+// 2b) A marca Escola Saudável no cabeçalho.
+for (const relLogo of ['img/logo-escola-saudavel.png', 'img/marca-escola-saudavel.png']) {
+  const logoUri = dataUri(path.join(root, 'assets', relLogo), 'image/png');
+  if (!html.includes(`assets/${relLogo}`)) throw new Error('Logo não encontrada no HTML: ' + relLogo);
+  html = html.split(`assets/${relLogo}`).join(logoUri);
+}
+
 // 3) Podcasts: incorpora apenas os arquivos efetivamente referenciados no HTML.
 html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo de áudio \(M4A\)<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo de áudio.</span>');
 const audioFiles = [...new Set([...html.matchAll(/assets\/audio\/[^"']+\.m4a/g)].map((m) => m[0]))];
